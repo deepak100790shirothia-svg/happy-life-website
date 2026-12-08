@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Life Matrimonial</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#home" class="brand">
+        <div class="brand-icon"><i class="fa-solid fa-heart"></i><i class="fa-solid fa-people-arrows"></i></div>
+        <div><h1>Happy Life</h1><h2>Matrimonial</h2></div>
+    </a>
+    <div class="tagline">Find Your Perfect Life Partner...</div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav id="navMenu">
+        <a class="active" href="#home"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="./register.html" class="yellow-button">
+    <i class="fa-solid fa-user-plus"></i>
+    Register Free
+</a>
+        <a href="#search"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+        <a href="#about"><i class="fa-solid fa-circle-info"></i> About Us</a>
+        <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+        <a class="register-link" href="register.html"><i class="fa-solid fa-gift"></i> Register Free</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">A BEAUTIFUL BEGINNING STARTS HERE</p>
+        <h2>Happy Life<br><span>Matrimonial</span></h2>
+        <div class="heart-divider"><span></span><i class="fa-solid fa-heart"></i><span></span></div>
+        <h3>Better Match... Happier Life...</h3>
+        <div class="free-label"><i class="fa-solid fa-star"></i> 100% Free Matrimonial Service</div>
+        <div class="free-points">
+            <span><i class="fa-solid fa-circle-check"></i> No Registration Fee</span>
+            <span><i class="fa-solid fa-circle-check"></i> No Membership Fee</span>
+            <span><i class="fa-solid fa-circle-check"></i> No Profile Viewing Fee</span>
+            <span><i class="fa-solid fa-circle-check"></i> No Hidden Charges</span>
+        </div>
+    </div>
+
+    <div class="search-card" id="search">
+        <h2><i class="fa-solid fa-magnifying-glass"></i> Search Your Match</h2>
+        <form id="searchForm">
+            <div class="field">
+                <label>Looking For:</label>
+                <div class="radio-set">
+                    <label><input type="radio" name="lookingFor" value="Bride" checked> Bride</label>
+                    <label><input type="radio" name="lookingFor" value="Groom"> Groom</label>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="ageFrom">Age From:</label>
+                <select id="ageFrom">
+                    <option>18</option><option>20</option><option>22</option>
+                    <option>24</option><option>26</option><option>28</option>
+                    <option>30</option>
+                </select>
+                <label class="to-label" for="ageTo">To</label>
+                <select id="ageTo">
+                    <option>35</option><option>40</option><option>45</option>
+                    <option>50</option><option>55</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="city">Location:</label>
+                <select id="city">
+                    <option value="">Select City</option>
+                    <option>Delhi</option><option>Mathura</option>
+                    <option>Agra</option><option>Jaipur</option>
+                    <option>Lucknow</option><option>Noida</option>
+                    <option>Gurugram</option><option>Other</option>
+                </select>
+            </div>
+
+            <button class="search-button" type="submit">
+                <i class="fa-solid fa-magnifying-glass"></i> Search Now
+            </button>
+        </form>
+        <div class="or"><span></span> OR <span></span></div>
+        <a href="./register.html" class="yellow-button">
+    <i class="fa-solid fa-user-plus"></i>
+    Register Free
+</a>
+    </div>
+</section>
+
+<section class="benefits">
+    <div><i class="fa-solid fa-users"></i><span>100% Free<br>Registration</span></div>
+    <div><i class="fa-solid fa-shield-halved"></i><span>Safe & Secure<br>Platform</span></div>
+    <div><i class="fa-solid fa-handshake"></i><span>Verified<br>Profiles</span></div>
+    <div><i class="fa-solid fa-heart"></i><span>Find Matches<br>Easily</span></div>
+    <div><i class="fa-solid fa-headset"></i><span>Member<br>Support</span></div>
+</section>
+
+<section class="content-grid">
+    <article class="panel why-panel">
+        <h2>Why Choose Us?</h2>
+        <ul>
+            <li><i class="fa-solid fa-circle-check"></i> Completely Free Matrimonial Service</li>
+            <li><i class="fa-solid fa-circle-check"></i> Genuine & Reviewed Profiles</li>
+            <li><i class="fa-solid fa-circle-check"></i> Easy Search Filters</li>
+            <li><i class="fa-solid fa-circle-check"></i> Privacy & Security Focus</li>
+            <li><i class="fa-solid fa-circle-check"></i> Connect with Like-Minded People</li>
+        </ul>
+        <div class="priority">Your Happiness<br>Our Priority... <i class="fa-regular fa-heart"></i></div>
+    </article>
+
+    <article class="panel profiles-panel" id="profiles">
+        <div class="panel-heading">
+            <h2>Popular Profiles</h2>
+            <a href="register.html">Register Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="profile-placeholder">
+            <i class="fa-solid fa-heart"></i>
+            <h3>Your Perfect Match Starts Here!</h3>
+            <p>Approved member profiles will appear here.</p>
+            <a href="register.html">Create Your Free Profile</a>
+        </div>
+        <p id="searchMessage" aria-live="polite"></p>
+    </article>
+
+    <article class="panel about-panel" id="about">
+        <h2>About Our Service</h2>
+        <p>Happy Life Matrimonial is a free platform to help adults find a compatible life partner. We believe in relationships built on trust, respect and understanding.</p>
+        <div class="together"><i class="fa-regular fa-heart"></i> Together Forever...</div>
+    </article>
+</section>
+
+<section class="join-banner">
+    <div>
+        <h2>Ready to Find Your Life Partner?</h2>
+        <p>Join Happy Life Matrimonial — Registration is Free!</p>
+    </div>
+    <a href="./register.html" class="yellow-button">
+    <i class="fa-solid fa-user-plus"></i>
+    Register Free
+</a>
+</section>
+</main>
+
+<footer class="footer" id="contact">
+    <div class="footer-brand">
+        <i class="fa-solid fa-heart"></i>
+        <strong>Happy Life Matrimonial</strong>
+        <span>Find Your Perfect Life Partner</span>
+    </div>
+    <nav class="footer-nav">
+        <a href="#home">Home</a><a href="register.html">Register</a>
+        <a href="#search">Search</a><a href="#about">About Us</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+
+    <div class="whatsapp-contact">
+    <a href="https://wa.me/919220832807" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+        Contact Us on WhatsApp
+    </a>
+</div>
+    <p>© <span id="year"></span> Happy Life Matrimonial. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Happy Life Matrimonial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="register-page">
+
+  <header class="register-header">
+    <a href="index.html" class="brand">Happy Life <span>Matrimonial</span></a>
+    <a href="index.html" class="back-link">← Home</a>
+  </header>
+
+  <main class="register-container">
+    <div class="register-heading">
+      <p class="eyebrow">YOUR JOURNEY BEGINS HERE</p>
+      <h1>Create Your Profile</h1>
+      <p>Register free and take the first step towards a happy life.</p>
+    </div>
+
+    <div class="progress-area">
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div class="step-labels">
+        <span class="active" id="label1">1. Personal</span>
+        <span id="label2">2. Details</span>
+        <span id="label3">3. Verify</span>
+      </div>
+    </div>
+
+    <form id="registrationForm" novalidate>
+
+      <!-- STEP 1 -->
+      <section class="form-step active" id="step1">
+        <h2>Personal Information</h2>
+        <p class="section-note">Tell us a little about yourself.</p>
+
+        <label>Full Name *</label>
+        <input id="fullName" type="text" maxlength="80"
+          placeholder="Enter your full name" required>
+
+        <div class="form-grid">
+          <div>
+            <label>Gender *</label>
+            <select id="gender" required>
+              <option value="">Select gender</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div>
+            <label>Date of Birth *</label>
+            <input id="dob" type="date" required>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div>
+            <label>Marital Status *</label>
+            <select id="maritalStatus" required>
+              <option value="">Select status</option>
+              <option>Never Married</option>
+              <option>Divorced</option>
+              <option>Widowed</option>
+              <option>Awaiting Divorce</option>
+            </select>
+          </div>
+          <div>
+            <label>Height</label>
+            <select id="height">
+              <option value="">Select height</option>
+              <option>4'10"</option><option>4'11"</option>
+              <option>5'0"</option><option>5'1"</option>
+              <option>5'2"</option><option>5'3"</option>
+              <option>5'4"</option><option>5'5"</option>
+              <option>5'6"</option><option>5'7"</option>
+              <option>5'8"</option><option>5'9"</option>
+              <option>5'10"</option><option>5'11"</option>
+              <option>6'0"</option><option>6'1"</option>
+              <option>6'2"</option><option>6'3"</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="button" class="primary-btn next-btn" data-next="2">
+          Continue →
+        </button>
+      </section>
+
+      <!-- STEP 2 -->
+      <section class="form-step" id="step2">
+        <h2>Education & Lifestyle</h2>
+        <p class="section-note">Help us understand your background.</p>
+
+        <label>Education</label>
+        <input id="education" type="text" maxlength="100"
+          placeholder="e.g. Graduate, MBA, B.Tech">
+
+        <label>Occupation</label>
+        <input id="occupation" type="text" maxlength="100"
+          placeholder="Your profession">
+
+        <label>Annual Income (Optional)</label>
+        <select id="income">
+          <option value="">Prefer not to say</option>
+          <option>Below ₹2 Lakh</option>
+          <option>₹2–5 Lakh</option>
+          <option>₹5–10 Lakh</option>
+          <option>₹10–20 Lakh</option>
+          <option>Above ₹20 Lakh</option>
+        </select>
+
+        <label>Current City *</label>
+        <input id="city" type="text" maxlength="80"
+          placeholder="Enter your city" required>
+
+        <label>About Yourself</label>
+        <textarea id="aboutMe" rows="4" maxlength="700"
+          placeholder="Write a few lines about yourself..."></textarea>
+
+        <div class="form-buttons">
+          <button type="button" class="secondary-btn" data-back="1">← Back</button>
+          <button type="button" class="primary-btn" data-next="3">Continue →</button>
+        </div>
+      </section>
+
+      <!-- STEP 3 -->
+      <section class="form-step" id="step3">
+        <h2>Mobile Verification</h2>
+        <p class="section-note">Verify your mobile number to submit your profile.</p>
+
+        <label>Mobile Number *</label>
+        <div class="phone-row">
+          <span>+91</span>
+          <input id="mobile" type="tel" inputmode="numeric"
+            maxlength="10" placeholder="10-digit mobile number" required>
+        </div>
+
+        <button type="button" id="sendOtpBtn" class="secondary-btn full-btn">
+          Send OTP
+        </button>
+
+        <div id="otpArea" class="otp-area" hidden>
+          <label>Enter 6-Digit OTP</label>
+          <input id="otp" type="text" inputmode="numeric"
+            maxlength="6" placeholder="Enter OTP">
+          <button type="button" id="verifyOtpBtn" class="secondary-btn full-btn">
+            Verify Mobile
+          </button>
+        </div>
+
+        <p id="verificationStatus" class="status-message" aria-live="polite"></p>
+
+        <label class="photo-label">Profile Photo (Optional)</label>
+        <input id="photo" type="file" accept="image/jpeg,image/png,image/webp">
+        <small>JPG, PNG or WebP. Maximum size 3 MB.</small>
+
+        <label class="terms-row">
+          <input id="consent" type="checkbox" requireds>
+          <span>I confirm that the information is true and I agree to the website's terms.</span>
+        </label>
+
+        <div class="form-buttons">
+          <button type="button" class="secondary-btn" data-back="2">← Back</button>
+          <button type="submit" id="submitBtn" class="primary-btn">
+  Submit Profile
+</button>
+        </div>
+      </section>
+
+      <div id="formMessage" class="form-message" role="status"></div>
+    </form>
+  </main>
+
+  <footer class="register-footer">
+    © 2026 Happy Life Matrimonial. All rights reserved.
+  </footer>
+
+  <script src="register.js"></script>
+</body>
+</html>
